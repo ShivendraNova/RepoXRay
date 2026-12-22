@@ -2,6 +2,8 @@
 
 **Turn any public GitHub repository into an interactive architecture map.** RepoXRay is an open-source, self-hostable codebase explorer that statically analyzes source imports and renders their relationships in an interactive graph.
 
+![RepoXRay architecture map analyzing expressjs/body-parser](docs/images/repoxray-architecture.png)
+
 ## Features
 
 - Analyze a public GitHub repository by URL and optionally select a branch, tag, or commit.
